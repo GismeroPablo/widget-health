@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WidgetHealth — Widget personal de Google Health para iOS</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      line-height: 1.6;
+      background: #0b1120;
+      color: #f8fafc;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    p { color: #cbd5e1; }
+    a { color: #34d399; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    ul { color: #cbd5e1; padding-left: 20px; }
+    footer { margin-top: 36px; font-size: 13px; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <h1>WidgetHealth</h1>
+  <p>Widget personal para iPhone (Scriptable) conectado con la Google Health API para consultar de un vistazo tu actividad diaria y descanso.</p>
+
+  <div class="card">
+    <h2>Qué muestra</h2>
+    <ul>
+      <li>Pasos diarios y progreso hacia tu objetivo</li>
+      <li>Distancia recorrida, calorías quemadas y minutos activos</li>
+      <li>Duración del sueño y frecuencia cardíaca media</li>
+      <li>Resumen de entrenamientos de carrera</li>
+    </ul>
+    <p>Todos los datos se consultan directamente desde el dispositivo del usuario mediante OAuth 2.0 y no se almacenan en servidores externos.</p>
+  </div>
+
+  <footer>
+    <a href="./privacy.html">Política de privacidad (Privacy Policy)</a>
+  </footer>
+</body>
+</html>
